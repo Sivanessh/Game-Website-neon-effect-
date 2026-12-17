@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+body {
+    color: white;
+    text-align: center;
+
+    /* Gaming Background Image */
+
+    background-image: url("https://images.unsplash.com/photo-1542751371-adc38448a05e");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* Header */
+
+header {
+    padding: 30px;
+    font-size: 28px;
+    color: #00ffff;
+    text-shadow: 0 0 25px #00ffff;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+/* Intro */
+
+.intro {
+    padding: 80px 20px;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.intro h2 {
+    font-size: 40px;
+    color: #ff00ff;
+    text-shadow: 0 0 15px #ff00ff;
+    margin-bottom: 10px;
+}
+
+/* Glowing Button */
+
+.glow-btn {
+    margin-top: 20px;
+    padding: 12px 30px;
+    background: transparent;
+    border: 2px solid #00ffff;
+    color: #18fad4;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.7s;
+}
+
+.glow-btn:hover {
+    background: #00ffff;
+    color: black;
+    box-shadow: 0 0 20px #00ffff;
+}
+
+/* Store Section */
+
+.store {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 60px 20px;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.game-box {
+    border: 2px solid #ff00ff;
+    padding: 20px;
+    width: 250px;
+    transition: 0.5s;
+    background: rgba(0, 0, 0, 0.7);
+}
+
+.game-box:hover {
+    box-shadow: 0 0 20px #ff00ff;
+    transform: scale(1.05);
+}
+
+/* Game Image */
+
+.game-box img {
+    width: 100%;
+    height: 130px;
+    margin-bottom: 10px;
+    
+}
+
+.buy {
+    margin-top: 10px;
+    padding: 8px 20px;
+    border: none;
+    background: #ff00ff;
+    color: white;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.buy:hover {
+    box-shadow: 0 0 15px #ff00ff;
+}
+
+/* About */
+
+.about {
+    padding: 50px 80px;
+    line-height: 1.6;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+/* Footer (Different Color) */
+
+footer {
+    padding: 20px;
+    background: #111;
+    color: #00ffff;
+    border-top: 2px solid #00ffff;
+}
+
+#text{
+      font-family: "Bitcount Prop Double Ink", system-ui;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0,
+    "SZP1" 0,
+    "SZP2" 0,
+    "XPN1" 0,
+    "XPN2" 0,
+    "YPN1" 0,
+    "YPN2" 0;
+}
